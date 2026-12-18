@@ -64,7 +64,15 @@ The organization needs an infrastructure solution that provides:
 
 ## Infrastructure Architecture
 
-Architecture diagram will be added following the network design phase.
+The following diagram illustrates the proposed Azure Active Directory infrastructure.
+
+<p align="center">
+  <img src="architecture/azure-ad-infrastructure-architecture.drawio.png" alt="Azure Active Directory Infrastructure Architecture" width="500">
+</p>
+
+[View Architecture Documentation](architecture/README.md)
+
+[View Editable Architecture Source](architecture/azure-ad-infrastructure-architecture.drawio)
 
 ## Implementation Progress
 
